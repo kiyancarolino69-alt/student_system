@@ -1,0 +1,18 @@
+{
+    "jr": {
+        "id": 900905,
+        "name": "john rey",
+        "course": "Bachelor of Science in Information Technology",
+        "year": "Second year",
+        "contact": "9787878678",
+        "password": "1234"
+    },
+    "kiyan": {
+        "id": 640572,
+        "name": "Carolino, Kiyan B.",
+        "course": "Bachelor of Science in Information Technology",
+        "year": "Second year",
+        "contact": "09082126338",
+        "password": "1234"
+    }
+}
